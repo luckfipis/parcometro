@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parquímetro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+
+    <header class="cabecalho">
+      <div class="icone-header">🅿</div>
+      <h1>Parquímetro</h1>
+      <p class="subtitulo">Calcule seu tempo de permanência</p>
+    </header>
+
+    <section class="tabela-tarifas">
+      <h2>Tabela de tarifas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Valor inserido</th>
+            <th>Tempo liberado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>R$ 1,00</td>
+            <td>30 minutos</td>
+          </tr>
+          <tr>
+            <td>R$ 1,75</td>
+            <td>60 minutos</td>
+          </tr>
+          <tr>
+            <td>R$ 3,00</td>
+            <td>120 minutos <span class="badge">máximo</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="obs">* Valores acima de R$ 3,00 geram troco. Valores entre as faixas liberam o tempo da faixa inferior.</p>
+    </section>
+
+    <section class="form-section">
+      <label for="valor">Valor inserido (R$)</label>
+      <div class="input-group">
+        <span class="prefix">R$</span>
+        <input
+          type="number"
+          id="valor"
+          min="0"
+          step="0.01"
+          placeholder="0,00"
+          aria-label="Valor em reais"
+        />
+      </div>
+      <div class="botoes">
+        <button id="calcular">Calcular</button>
+        <button id="limpar" class="btn-secundario">Limpar</button>
+      </div>
+    </section>
+
+    <div id="resultado" class="resultado" role="alert" aria-live="polite"></div>
+
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
